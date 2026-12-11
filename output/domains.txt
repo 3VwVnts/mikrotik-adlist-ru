@@ -1,5 +1,5 @@
 # MikroTik AdList RU — сводный блок-лист (реклама + трекеры, RU-сегмент)
-# Сгенерирован: 2026-12-10 10:02 UTC
+# Сгенерирован: 2026-12-11 15:46 UTC
 # Формат: hosts (0.0.0.0 domain) — для RouterOS 7.15+: /ip dns adlist
 # Также поддерживается AdGuard Home, Pi-hole и любой hosts-совместимый блокер.
 #
@@ -12,7 +12,7 @@
 #   - HaGeZi Multi NORMAL (зеркало в hosts-формате) (181577 дом.)
 #   - Steven Black unified hosts (87665 дом.)
 #   - OISD basic (зеркало в hosts-формате) (64622 дом.)
-#   - Peter Lowe's Blocklist (3578 дом.)
+#   - Peter Lowe's Blocklist (3573 дом.)
 0--d.com
 0-02.net
 0-btc.com
@@ -143613,6 +143613,7 @@ moonshinepartners.com
 moontag.com
 moontrkr.com
 moontuftboy.com
+moonwager.com
 moonx.io
 mooragemisos.cyou
 mooredturbcruety.cyou

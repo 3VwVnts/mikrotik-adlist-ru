@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10 10:02 UTC",
-  "total_unique_domains": 277392,
+  "generated": "2026-12-11 15:46 UTC",
+  "total_unique_domains": 277393,
   "whitelist_size": 74,
   "tracker_overrides_size": 135,
   "whitelist_removed": 30,
@@ -88,7 +88,7 @@
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "format": "hosts",
       "status": "OK",
-      "domains": 3578,
+      "domains": 3573,
       "whitelist_removed": 1
     }
   ]
