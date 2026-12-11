@@ -1,0 +1,95 @@
+{
+  "generated": "2026-12-10 10:02 UTC",
+  "total_unique_domains": 277392,
+  "whitelist_size": 74,
+  "tracker_overrides_size": 135,
+  "whitelist_removed": 30,
+  "whitelist_hits": [
+    "alt-ad.mail.ru",
+    "csp.yandex.net",
+    "extmaps-api.yandex.net",
+    "interia-24-pl.livejournal.com",
+    "interia-info.livejournal.com",
+    "kiks.yandex.ru",
+    "livejournal.com",
+    "metrika.yandex.ru",
+    "ms.yandex.ru",
+    "mstat.mos.ru",
+    "ok.mail.ru",
+    "postbox.mos.ru",
+    "r.my.com",
+    "sentry01.zerg.rambler.ru",
+    "showbiz.mail.ru",
+    "stat.livejournal.com",
+    "stats.mos.ru",
+    "svi.online.sberbank.ru",
+    "test.rutube.ru",
+    "top-staging.mail.ru",
+    "top100-images.rambler.ru",
+    "twojenewsy24pl.livejournal.com",
+    "webserv.mos.ru",
+    "winline.rambler.ru",
+    "www.interia-24-pl.livejournal.com",
+    "www.interia-info.livejournal.com",
+    "www.twojenewsy24pl.livejournal.com",
+    "xapi.ozon.ru",
+    "yast.rutube.ru",
+    "zen-test.yandex.ru"
+  ],
+  "sources": [
+    {
+      "category": "core",
+      "name": "RU AdList — рекламные сервера (adservers)",
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/refs/heads/master/advblock/adservers.txt",
+      "format": "adblock",
+      "status": "OK",
+      "domains": 7614,
+      "whitelist_removed": 0
+    },
+    {
+      "category": "core",
+      "name": "RU AdList: Counters (счётчики)",
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/refs/heads/master/cntblock.txt",
+      "format": "adblock",
+      "status": "OK",
+      "domains": 555,
+      "whitelist_removed": 5
+    },
+    {
+      "category": "core",
+      "name": "HaGeZi Multi NORMAL (зеркало в hosts-формате)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/hagezi_multinormal.txt",
+      "format": "hosts",
+      "status": "OK",
+      "domains": 181577,
+      "whitelist_removed": 15
+    },
+    {
+      "category": "core",
+      "name": "Steven Black unified hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "format": "hosts",
+      "status": "OK",
+      "domains": 87665,
+      "whitelist_removed": 11
+    },
+    {
+      "category": "core",
+      "name": "OISD basic (зеркало в hosts-формате)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/oisd_basic.txt",
+      "format": "hosts",
+      "status": "OK",
+      "domains": 64622,
+      "whitelist_removed": 8
+    },
+    {
+      "category": "core",
+      "name": "Peter Lowe's Blocklist",
+      "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
+      "format": "hosts",
+      "status": "OK",
+      "domains": 3578,
+      "whitelist_removed": 1
+    }
+  ]
+}

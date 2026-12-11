@@ -1,0 +1,91 @@
+{
+  "core": [
+    {
+      "name": "RU AdList — рекламные сервера (adservers)",
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/refs/heads/master/advblock/adservers.txt",
+      "format": "adblock",
+      "note": "Канонический российский адлист (команда RU AdList/LetsFixIt). Домены рекламных серверов RU-сегмента. В браузерном фильтре RU AdList много правил с путями — на уровне DNS используется именно список доменных серверов."
+    },
+    {
+      "name": "RU AdList: Counters (счётчики)",
+      "url": "https://raw.githubusercontent.com/easylist/ruadlist/refs/heads/master/cntblock.txt",
+      "format": "adblock",
+      "note": "Российские счётчики и аналитика (Яндекс.Метрика, top-fwz1.mail.ru и т.п.)."
+    },
+    {
+      "name": "HaGeZi Multi NORMAL (зеркало в hosts-формате)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/hagezi_multinormal.txt",
+      "format": "hosts",
+      "note": "Глобальная базовая защита: реклама + трекеры, низкий риск ложных срабатываний. Зеркало в формате hosts для MikroTik (IgorKha/mikrotik-adlist, обновляется еженедельно)."
+    },
+    {
+      "name": "Steven Black unified hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "format": "hosts",
+      "note": "Классический объединённый hosts-список: реклама, вредоносные домены."
+    },
+    {
+      "name": "OISD basic (зеркало в hosts-формате)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/oisd_basic.txt",
+      "format": "hosts",
+      "note": "OISD (sjhgvr) — консервативно курируемый список, минимальный риск сломать сайт. У оригинала hosts-формат отключён с 2024, зеркало конвертировано в hosts."
+    },
+    {
+      "name": "Peter Lowe's Blocklist",
+      "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
+      "format": "hosts",
+      "note": "Старейший аккуратный список рекламных доменов (с 2005 г.)."
+    }
+  ],
+  "optional": [
+    {
+      "name": "HaGeZi Pro (зеркало)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/hagezi_pro.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "Агрессивнее Normal: блокирует больше CDN-рекламы, чуть выше риск ложных срабатываний."
+    },
+    {
+      "name": "HaGeZi Threat Intelligence Feeds (зеркало)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/hagezi_threat_intelligence_feeds.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "~830 тыс. строк. Уровень 'максимум': вирусы, фишинг, скам, трекеры. Только для устройств с запасом RAM."
+    },
+    {
+      "name": "AdGuard DNS filter (зеркало)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/adguard_dns_filter.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "Официальный DNS-фильтр AdGuard (тот самый, что работает в AdGuard Home/DNS). Полностью перекрывается нашей сборкой — включайте вместо неё, если хотите 'как у AdGuard'."
+    },
+    {
+      "name": "OISD full (зеркало)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/oisd_full.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "Большая версия OISD (~214 тыс. записей)."
+    },
+    {
+      "name": "1Hosts (Pro, зеркало)",
+      "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/1hosts_pro.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "1Hosts Pro — средний уровень между Lite и Xtra."
+    },
+    {
+      "name": "NoCoin (майнинг-скрипты)",
+      "url": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
+      "format": "hosts",
+      "enabled": false,
+      "note": "Блокировка браузерных криптомайнеров."
+    },
+    {
+      "name": "No Google (полная блокировка Google)",
+      "url": "https://raw.githubusercontent.com/nickspaargaren/no-google/master/pihole-google-adguard.txt",
+      "format": "adblock",
+      "enabled": false,
+      "note": "ЖЁСТКИЙ вариант: блокирует весь трафик Google. Обычным пользователям не включать."
+    }
+  ]
+}

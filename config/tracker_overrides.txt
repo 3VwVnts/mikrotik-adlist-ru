@@ -1,0 +1,173 @@
+# ============================================================================
+# Tracker overrides — рекламные сети и счётчики, которые ОСТАЮТСЯ
+# заблокированными, даже если их корневой домен есть в whitelist.
+#
+# Зачем: whitelist разблокирует корневые домены российских сервисов
+# (yandex.ru, mail.ru, vk.com, sberbank.ru...), а вместе с ними в whitelist
+# попадали бы и их собственные рекламные сети и счётчики. Здесь мы вернём
+# их под блокировку — это не ломает сами сервисы, но убирает рекламу и
+# телеметрию. Действует на домен и все его поддомены.
+#
+# Если что-то из этого списка вдруг понадобится какому-то сервису — просто
+# перенесите строку в whitelist.txt.
+# ============================================================================
+
+# --- Яндекс: реклама и аналитика ---
+mc.yandex.ru
+metrica.yandex.ru
+appmetrica.yandex.ru
+an.yandex.ru
+awaps.yandex.net
+adfox.yandex.ru
+adfox.ru
+adsdk.yandex.ru
+yandexadexchange.net
+advertising.yandex.ru
+adfstat.yandex.ru
+amc.yandex.ru
+analytics.yandex.ru
+bs.yandex.ru
+bs-meta.yandex.ru
+bs-metadsp.yandex.ru
+clck.yandex.ru
+clck.yandex.com
+banners.mobile.yandex.net
+ads.edadeal.yandex.ru
+awsync.yandex.ru
+browser-updater.yandex.net
+
+# --- Mail.ru / VK / OK: реклама и счётчики ---
+ad.mail.ru
+an.mail.ru
+top-fwz1.mail.ru
+1l-hit.mail.ru
+1l-view.mail.ru
+b2.mail.ru
+alt-r.my.com
+ads.vk.com
+ads.vk.ru
+ads.ok.ru
+analytics.vk.ru
+
+# --- Банки: телеметрия ---
+ads.sber.ru
+analytics.sberbank.ru
+api-statist.tinkoff.ru
+adengine.rt.ru
+
+# --- Ритейл / телеком / медиа: аналитика ---
+a.mts.ru
+api-marketolog.mts.ru
+analytics.tele2.ru
+analytics.dns-shop.ru
+analytics-api.mvideo.ru
+a.wb.ru
+acollector.wb.ru
+ads-media.wildberries.ru
+ac.avito.ru
+a.rutube.ru
+adserver.livejournal.com
+api-metric.gosweb.gosuslugi.ru
+
+# --- Дополнительно (вторая итерация по факту сборки) ---
+# Яндекс: телеметрия и рекламные сервисы (НЕ блокируем kiks.yandex.ru —
+# авторизация, metrika.yandex.ru — веб-интерфейс, extmaps-api.yandex.net — карты)
+mc.yandex.com
+metrics.yandex.net
+appmetrica.yandex.com
+appmetrica.yandex.net
+uaas.yandex.ru
+market-click-baobab.yandex.ru
+informer.yandex.ru
+events.plus.yandex.net
+telemetry.music.yandex.net
+statchecker.yandex.ru
+easy-monetization.s3.yandex.net
+banners-slb.mobile.yandex.net
+analytics.mobile.yandex.net
+awaps.yandex.ru
+startup.mobile.yandex.net
+static-mon.yandex.net
+log.strm.yandex.ru
+indetiske.ya.ru
+marketing.trvl.yandex.net
+abt.s3.yandex.net
+sovetnik.yandex.net
+sovetnik.market.yandex.ru
+offerwall.yandex.net
+impression.appmetrika.yandex.com
+
+# Mail.ru / my.com: реклама и счётчики
+r0.mail.ru
+rs.mail.ru
+xray.mail.ru
+top.mail.ru
+top.list.ru
+top-fwz2.mail.ru
+top5.mail.ru
+media-stat.mail.ru
+mediator.mail.ru
+mediator.imgsmail.ru
+radar.imgsmail.ru
+mail.radar.imgsmail.ru
+fmdata.imgsmail.ru
+media-advcycle.imgsmail.ru
+relap.mail.ru
+target.my.com
+tracker-api.my.com
+
+# VK
+ms.vk.com
+ms.vk.ru
+
+# Банки: телеметрия (не влияет на платёжные API)
+clickstream.sberbank.ru
+counter.sberbank.ru
+visor.sberbank.ru
+visor.sbrf.ru
+ext.clickstream.sbrf.ru
+metrics.alfabank.ru
+metrics.gbo.gazprombank.ru
+telemetry.raiffeisen.ru
+
+# Телеком: рекламные блоки
+rtb.mts.ru
+rtb.beeline.ru
+ops.beeline.ru
+metrica.beeline.ru
+fcpe.beeline.ru
+metrics.obs.mts.ru
+client-analytics.mts.ru
+collector.mana.rt.ru
+metrics-flow.key.rt.ru
+
+# Ритейл / медиа
+counter.drom.ru
+cs.avito.ru
+mon.avito.ru
+stats.avito.ru
+pixel-frontend.avito.ru
+nel.wb.ru
+journal-bt.wildberries.ru
+fmon.citilink.ru
+goya.rutube.ru
+log.rutube.ru
+ssp.rutube.ru
+logger.ivi.ru
+
+# Rambler: счётчики и рекламная сеть
+cnt.rambler.ru
+counter.rambler.ru
+pixel.rambler.ru
+sync.rambler.ru
+rcounter.rambler.ru
+scounter.rambler.ru
+scnt.rambler.ru
+top100.rambler.ru
+ssp01.rambler.ru
+kraken.rambler.ru
+rcmjs.rambler.ru
+redsquare.rambler.ru
+cpa-elements.rambler.ru
+trafffgen.rambler.ru
+

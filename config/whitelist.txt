@@ -1,0 +1,102 @@
+# ============================================================================
+# Белый список (whitelist) — домены, которые сборка ГАРАНТИРОВАННО не блокирует.
+# Действует на сам домен и все его поддомены.
+#
+# Здесь собраны корневые домены российских сервисов и их CDN, которые
+# иногда попадают в международные блок-листы и из-за этого ломают
+# оплату, авторизацию, картинки и видео в RU-сегменте.
+#
+# Формат: один домен на строку, строки с # — комментарии.
+#
+# Счётчики и рекламные сети Яндекса (mc.yandex.ru, an.yandex.ru, adfox.ru)
+# НЕ внесены в whitelist — они блокируются как трекеры. Если нужно разблокировать
+# какой-то домен — просто добавьте его сюда и запустите сборку заново.
+# ============================================================================
+
+# --- Яндекс (основные сервисы и CDN) ---
+yandex.ru
+ya.ru
+yandex.net
+yandex.com
+yandex.st
+yastatic.net
+yastat.net
+yandexcloud.net
+yandex-team.ru
+yoomoney.ru
+
+# --- Mail.ru / VK / OK и их CDN ---
+mail.ru
+list.ru
+bk.ru
+inbox.ru
+imgsmail.ru
+my.com
+mycdn.me
+userapi.com
+vk.com
+vk.ru
+vkuser.net
+vk-cdn.net
+vkuservideo.net
+ok.ru
+odnoklassniki.ru
+livejournal.com
+
+# --- Госуслуги и государство ---
+gosuslugi.ru
+nalog.ru
+nalog.gov.ru
+mos.ru
+gov.ru
+kremlin.ru
+
+# --- Банки и оплата ---
+sber.ru
+sberbank.ru
+sberbank.com
+sbrf.ru
+sbercloud.ru
+tinkoff.ru
+tbank.ru
+tinkoff.com
+alfabank.ru
+vtb.ru
+vtb24.ru
+raiffeisen.ru
+open.ru
+gazprombank.ru
+
+# --- Маркетплейсы и доставка ---
+ozon.ru
+wildberries.ru
+wb.ru
+wbbasket.ru
+avito.ru
+dns-shop.ru
+mvideo.ru
+citilink.ru
+lamoda.ru
+samokat.ru
+vkusvill.ru
+magnit.ru
+megamarket.ru
+sbermegamarket.ru
+drom.ru
+auto.ru
+
+# --- Телеком ---
+mts.ru
+beeline.ru
+megafon.ru
+tele2.ru
+t2.ru
+rt.ru
+rostelecom.ru
+domru.ru
+
+# --- Медиа и прочие сервисы ---
+rutube.ru
+ivi.ru
+rambler.ru
+1c.ru
