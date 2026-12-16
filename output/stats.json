@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-13 11:23 UTC",
-  "total_unique_domains": 277393,
+  "generated": "2026-12-16 13:06 UTC",
+  "total_unique_domains": 272875,
   "whitelist_size": 74,
   "tracker_overrides_size": 135,
-  "whitelist_removed": 30,
+  "whitelist_removed": 32,
   "whitelist_hits": [
     "alt-ad.mail.ru",
     "csp.yandex.net",
@@ -26,6 +26,7 @@
     "test.rutube.ru",
     "top-staging.mail.ru",
     "top100-images.rambler.ru",
+    "tracker.my.com",
     "twojenewsy24pl.livejournal.com",
     "webserv.mos.ru",
     "winline.rambler.ru",
@@ -34,7 +35,8 @@
     "www.twojenewsy24pl.livejournal.com",
     "xapi.ozon.ru",
     "yast.rutube.ru",
-    "zen-test.yandex.ru"
+    "zen-test.yandex.ru",
+    "zyreygfdhdh.website.yandexcloud.net"
   ],
   "sources": [
     {
@@ -61,8 +63,8 @@
       "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/hagezi_multinormal.txt",
       "format": "hosts",
       "status": "OK",
-      "domains": 181577,
-      "whitelist_removed": 15
+      "domains": 175007,
+      "whitelist_removed": 17
     },
     {
       "category": "core",
@@ -70,7 +72,7 @@
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "format": "hosts",
       "status": "OK",
-      "domains": 87665,
+      "domains": 90740,
       "whitelist_removed": 11
     },
     {
@@ -79,7 +81,7 @@
       "url": "https://raw.githubusercontent.com/IgorKha/mikrotik-adlist/main/hosts/oisd_basic.txt",
       "format": "hosts",
       "status": "OK",
-      "domains": 64622,
+      "domains": 64840,
       "whitelist_removed": 8
     },
     {
@@ -88,7 +90,7 @@
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "format": "hosts",
       "status": "OK",
-      "domains": 3573,
+      "domains": 3580,
       "whitelist_removed": 1
     }
   ]
