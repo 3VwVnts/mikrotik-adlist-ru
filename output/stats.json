@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16 13:06 UTC",
-  "total_unique_domains": 272875,
+  "generated": "2026-12-19 07:22 UTC",
+  "total_unique_domains": 274101,
   "whitelist_size": 74,
   "tracker_overrides_size": 135,
   "whitelist_removed": 32,
@@ -72,7 +72,7 @@
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "format": "hosts",
       "status": "OK",
-      "domains": 90740,
+      "domains": 91960,
       "whitelist_removed": 11
     },
     {
@@ -90,7 +90,7 @@
       "url": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
       "format": "hosts",
       "status": "OK",
-      "domains": 3580,
+      "domains": 3578,
       "whitelist_removed": 1
     }
   ]
